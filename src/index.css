@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --nemesis-bg-void: #000000;
+  --nemesis-bg-panel: #090803;
+  --nemesis-bg-elevated: #110F05;
+  --nemesis-border-dim: #3D3100;
+  --nemesis-border-active: #FFD700;
+  --nemesis-gold: #FFD700;
+  --nemesis-electric: #FFEE00;
+  --nemesis-amber: #CCA300;
+  --nemesis-muted: #A88E38;
+  --nemesis-text: #F5F0D8;
+  --font-display: "Chakra Petch", sans-serif;
+  --font-sans: "DM Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  background-color: var(--nemesis-bg-void);
+  color: var(--nemesis-text);
+  font-family: var(--font-sans);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

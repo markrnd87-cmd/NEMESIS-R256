@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "file": "/assets/sprites/part-01.png",
+    "w": 200,
+    "h": 180
+  },
+  {
+    "id": 2,
+    "file": "/assets/sprites/part-02.png",
+    "w": 166,
+    "h": 156
+  },
+  {
+    "id": 3,
+    "file": "/assets/sprites/part-03.png",
+    "w": 118,
+    "h": 104
+  },
+  {
+    "id": 4,
+    "file": "/assets/sprites/part-04.png",
+    "w": 104,
+    "h": 153
+  },
+  {
+    "id": 5,
+    "file": "/assets/sprites/part-05.png",
+    "w": 108,
+    "h": 151
+  },
+  {
+    "id": 6,
+    "file": "/assets/sprites/part-06.png",
+    "w": 46,
+    "h": 143
+  },
+  {
+    "id": 7,
+    "file": "/assets/sprites/part-07.png",
+    "w": 41,
+    "h": 139
+  },
+  {
+    "id": 8,
+    "file": "/assets/sprites/part-08.png",
+    "w": 155,
+    "h": 57
+  },
+  {
+    "id": 9,
+    "file": "/assets/sprites/part-09.png",
+    "w": 115,
+    "h": 52
+  },
+  {
+    "id": 10,
+    "file": "/assets/sprites/part-10.png",
+    "w": 161,
+    "h": 76
+  },
+  {
+    "id": 11,
+    "file": "/assets/sprites/part-11.png",
+    "w": 111,
+    "h": 129
+  },
+  {
+    "id": 12,
+    "file": "/assets/sprites/part-12.png",
+    "w": 121,
+    "h": 143
+  },
+  {
+    "id": 13,
+    "file": "/assets/sprites/part-13.png",
+    "w": 125,
+    "h": 113
+  },
+  {
+    "id": 14,
+    "file": "/assets/sprites/part-14.png",
+    "w": 107,
+    "h": 72
+  },
+  {
+    "id": 15,
+    "file": "/assets/sprites/part-15.png",
+    "w": 52,
+    "h": 19
+  },
+  {
+    "id": 16,
+    "file": "/assets/sprites/part-16.png",
+    "w": 51,
+    "h": 19
+  },
+  {
+    "id": 17,
+    "file": "/assets/sprites/part-17.png",
+    "w": 109,
+    "h": 65
+  },
+  {
+    "id": 18,
+    "file": "/assets/sprites/part-18.png",
+    "w": 93,
+    "h": 58
+  },
+  {
+    "id": 19,
+    "file": "/assets/sprites/part-19.png",
+    "w": 63,
+    "h": 64
+  },
+  {
+    "id": 20,
+    "file": "/assets/sprites/part-20.png",
+    "w": 74,
+    "h": 53
+  },
+  {
+    "id": 21,
+    "file": "/assets/sprites/part-21.png",
+    "w": 109,
+    "h": 65
+  },
+  {
+    "id": 22,
+    "file": "/assets/sprites/part-22.png",
+    "w": 92,
+    "h": 58
+  },
+  {
+    "id": 23,
+    "file": "/assets/sprites/part-23.png",
+    "w": 63,
+    "h": 64
+  },
+  {
+    "id": 24,
+    "file": "/assets/sprites/part-24.png",
+    "w": 74,
+    "h": 53
+  },
+  {
+    "id": 25,
+    "file": "/assets/sprites/part-25.png",
+    "w": 85,
+    "h": 56
+  },
+  {
+    "id": 26,
+    "file": "/assets/sprites/part-26.png",
+    "w": 90,
+    "h": 42
+  },
+  {
+    "id": 27,
+    "file": "/assets/sprites/part-27.png",
+    "w": 39,
+    "h": 48
+  },
+  {
+    "id": 28,
+    "file": "/assets/sprites/part-28.png",
+    "w": 85,
+    "h": 50
+  },
+  {
+    "id": 29,
+    "file": "/assets/sprites/part-29.png",
+    "w": 43,
+    "h": 59
+  },
+  {
+    "id": 30,
+    "file": "/assets/sprites/part-30.png",
+    "w": 190,
+    "h": 130
+  },
+  {
+    "id": 31,
+    "file": "/assets/sprites/part-31.png",
+    "w": 206,
+    "h": 110
+  },
+  {
+    "id": 32,
+    "file": "/assets/sprites/part-32.png",
+    "w": 255,
+    "h": 170
+  },
+  {
+    "id": 33,
+    "file": "/assets/sprites/part-33.png",
+    "w": 265,
+    "h": 171
+  },
+  {
+    "id": 34,
+    "file": "/assets/sprites/part-34.png",
+    "w": 263,
+    "h": 180
+  },
+  {
+    "id": 35,
+    "file": "/assets/sprites/part-35.png",
+    "w": 155,
+    "h": 175
+  },
+  {
+    "id": 36,
+    "file": "/assets/sprites/part-36.png",
+    "w": 147,
+    "h": 129
+  },
+  {
+    "id": 37,
+    "file": "/assets/sprites/part-37.png",
+    "w": 88,
+    "h": 143
+  },
+  {
+    "id": 38,
+    "file": "/assets/sprites/part-38.png",
+    "w": 88,
+    "h": 144
+  },
+  {
+    "id": 39,
+    "file": "/assets/sprites/part-39.png",
+    "w": 102,
+    "h": 157
+  },
+  {
+    "id": 40,
+    "file": "/assets/sprites/part-40.png",
+    "w": 101,
+    "h": 157
+  },
+  {
+    "id": 41,
+    "file": "/assets/sprites/part-41.png",
+    "w": 194,
+    "h": 181
+  },
+  {
+    "id": 42,
+    "file": "/assets/sprites/part-42.png",
+    "w": 115,
+    "h": 131
+  },
+  {
+    "id": 43,
+    "file": "/assets/sprites/part-43.png",
+    "w": 101,
+    "h": 131
+  },
+  {
+    "id": 44,
+    "file": "/assets/sprites/part-44.png",
+    "w": 60,
+    "h": 119
+  },
+  {
+    "id": 45,
+    "file": "/assets/sprites/part-45.png",
+    "w": 60,
+    "h": 119
+  },
+  {
+    "id": 46,
+    "file": "/assets/sprites/part-46.png",
+    "w": 94,
+    "h": 132
+  },
+  {
+    "id": 47,
+    "file": "/assets/sprites/part-47.png",
+    "w": 94,
+    "h": 132
+  },
+  {
+    "id": 48,
+    "file": "/assets/sprites/part-48.png",
+    "w": 195,
+    "h": 174
+  }
+]
